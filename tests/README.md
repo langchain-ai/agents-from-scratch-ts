@@ -14,8 +14,8 @@ The testing suite mirrors the Python-based testing framework but adapted for Typ
 ## Installation
 
 ```bash
-# Install dependencies
-npm install
+# Install dependencies from the checked-in lockfile (Node.js 22 or later)
+npm ci
 ```
 
 ## Running Tests

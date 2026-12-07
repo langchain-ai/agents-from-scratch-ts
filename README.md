@@ -6,19 +6,15 @@ This repository contains implementations of AI email assistants built using Lang
 
 - Install the latest version of [JupyterLab or Jupyter Notebook](https://jupyter.org/install)
 - Install [TS-Lab Typescript Kernel for Notebooks](https://github.com/yunabe/tslab#display-rich-objects)
-- Node.js (v18 or higher recommended)
-- A package manager (npm, yarn, or pnpm)
+- Node.js 22 or later
+- npm
 
 ### 1. Install Dependencies
 
-Clone the repository and install the necessary packages:
+Clone the repository and install from the checked-in lockfile to apply the archive dependency override:
 
 ```bash
-npm install
-# or
-yarn install
-# or
-pnpm install
+npm ci
 ```
 
 ### 2. Environment Setup
